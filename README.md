@@ -698,3 +698,4 @@
 | ![](https://avatars.steamstatic.com/9dc45822731bb941185e406eb79044118b34e3a0.jpg) | 小宁                             | [76561198389667313](https://steamcommunity.com/profiles/76561198389667313/) | ✅           | 2026-11-17 07:14:59 |          |
 | ![](https://avatars.steamstatic.com/c3b47d2648218fadf61916d0671046adecafc269.jpg) | 598                            | [76561198974934600](https://steamcommunity.com/profiles/76561198974934600/) | ✅           | 2026-11-21 13:22:35 |          |
 | ![](https://avatars.steamstatic.com/b84b879d71bb61da334d54464e47bf3dc50da212.jpg) | Nathan                         | [76561199120201845](https://steamcommunity.com/profiles/76561199120201845/) | ✅           | 2026-11-23 15:54:48 |          |
+| ![](https://avatars.steamstatic.com/a89b34a99cb1fd1c4345e5882bd7097e682a9820.jpg) | 懒癌晚期患者                         | [76561198400847246](https://steamcommunity.com/profiles/76561198400847246/) | ✅           | 2026-12-08 13:33:55 |          |
